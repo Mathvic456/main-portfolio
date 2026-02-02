@@ -13,7 +13,7 @@ const teamMembers = [
     index: 0,
   },
   {
-    name: 'Jordan Chen',
+    name: 'Omelihunna Iheanacho',
     role: 'Lead Developer & Software Engineer',
     bio: 'Full-stack engineer with deep expertise in modern web technologies. Jordan builds scalable, performant solutions that bring designs to life with precision.',
     skills: ['Full-Stack Development', 'React/Next.js', 'Backend Systems', 'DevOps'],
@@ -136,7 +136,7 @@ export function Team() {
           </h2>
           <div className="h-1 w-20 bg-foreground rounded-full mb-6"></div>
           <p className="text-muted-foreground text-base md:text-lg max-w-3xl leading-relaxed">
-            Two specialists united by a shared vision: creating exceptional digital
+            Three specialists united by a shared vision: creating exceptional digital
             experiences that make an impact. Together, design and development form a
             powerful partnership.
           </p>
