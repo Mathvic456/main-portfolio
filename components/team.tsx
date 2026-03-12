@@ -152,7 +152,7 @@ export function Team() {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 mt-20 pt-12 border-t-2 border-border">
           {[
             { number: '15+', label: 'Years Combined' },
-            { number: '50+', label: 'Projects Delivered' },
+            { number: '30+', label: 'Projects Delivered' },
             { number: '100%', label: 'Client Satisfaction' },
             { number: '24h', label: 'Response Time' },
           ].map((stat) => (

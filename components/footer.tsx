@@ -109,7 +109,7 @@ Best regards`;
                 </a>
               </li>
               <li className="pt-2 flex gap-4">
-                <a
+                {/* <a
                   href="https://twitter.com"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -132,7 +132,7 @@ Best regards`;
                   className="text-muted-foreground hover:text-foreground transition-colors duration-300"
                 >
                   GitHub
-                </a>
+                </a> */}
               </li>
             </ul>
           </div>
@@ -141,7 +141,7 @@ Best regards`;
         {/* Divider */}
         <div className="border-t-2 border-border pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center text-xs md:text-sm text-muted-foreground gap-4">
-            <p>&copy; 2024 Studio Collective. All rights reserved.</p>
+            <p>&copy; 2026 Studio Collective. All rights reserved.</p>
             <div className="flex gap-6">
               <a
                 href="#"

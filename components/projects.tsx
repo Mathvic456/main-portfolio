@@ -32,6 +32,33 @@ const projects = [
     preview: 'https://app.dorascribe.ai',
   },
   {
+    title: 'Kablux',
+    description:
+      'Official website of kablux nigeria. A ride hailing company/service system in nigeria aimed at redifining riding standards in nigeria.',
+    tags: ['Design System', 'Next.js', 'Tailwind CSS', 'Vercel'],
+    year: '2025',
+    link: 'https://kabluxe.com',
+    preview: 'https://kabluxe.com',
+  },
+  {
+    title: 'Avenue Suites',
+    description:
+      'Official website of Avenue suites. ',
+    tags: ['Design System', 'Next.js', 'Tailwind CSS', 'Vercel'],
+    year: '2025',
+    link: 'https://avenue-suites-one.vercel.app',
+    preview: 'https://avenue-suites-one.vercel.app',
+  },
+  {
+    title: 'TAR Foundation',
+    description:
+      'Official website of Trauma and Addiction Recovery (TAR) Foundation. ',
+    tags: ['Design System', 'Next.js', 'Tailwind CSS', 'Vercel'],
+    year: '2025',
+    link: 'https://mind-heal-ngo.vercel.app',
+    preview: 'https://mind-heal-ngo.vercel.app',
+  },
+  {
     title: 'LuxuryByEsta e-Commerce',
     description:
       'An e-commerce platform built specifically for customers.',

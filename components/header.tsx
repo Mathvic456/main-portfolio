@@ -25,7 +25,7 @@ export function Header() {
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 animate-fade-in">
-      <nav className="flex items-center justify-between px-6 py-4 md:px-12 backdrop-blur-md bg-background/90 border-b-2 border-border">
+      <nav className="flex items-center justify-between px-6 py-4 md:px-12 backdrop-blur-lg bg-background/90 border-b-2 border-border">
         <a href="#home" className="flex items-center gap-2 hover:opacity-80 transition-opacity">
           <div className="w-9 h-9 bg-foreground rounded-lg flex items-center justify-center">
             <span className="text-background font-bold text-sm">SC</span>
